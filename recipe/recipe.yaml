@@ -1,5 +1,5 @@
 context:
-  version: "7.4.1"
+  version: "7.5.0"
 
 package:
   name: usage
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/jdx/usage/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 64efd5e6d959ec82336ad84defec26b3dbf34ff917c4e38391db55656dd86488
+  sha256: 85131fc0a2a55e7756b46d543b80a6531ec211f1921d4694cfba7b64ed7cf8b6
 
 build:
   number: 0
